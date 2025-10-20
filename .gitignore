@@ -219,3 +219,4 @@ __marimo__/
 *.sql 
 *.lock
 .DS_Store
+.liorAsrasTests
