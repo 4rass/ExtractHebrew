@@ -11,7 +11,7 @@ This script solves common issues when working with PDF files containing mixed He
 - Maintains correct text alignment and formatting
 
 ## 📋 Requirements
-
+ 
 ```bash
 pip install pdfplumber openpyxl python-bidi pandas
 ```
